@@ -1,0 +1,492 @@
+[2026-12-10 12:35:27] ======================================================================
+[2026-12-10 12:35:27] NEW RUN
+[2026-12-10 12:35:27] USER TASK: open https://github.com/vercel-labs/agent-browser AND TELL ME WHAT IS THE USE OF THIS 
+[2026-12-10 12:35:27] Loaded 33 tools: ['agent_browser_tools_profiles', 'agent_browser_open', 'agent_browser_flow_list', 'agent_browser_flow_run', 'agent_browser_flow_steps', 'agent_browser_flow_save', 'agent_browser_read', 'agent_browser_snapshot', 'agent_browser_click', 'agent_browser_fill', 'agent_browser_type', 'agent_browser_press', 'agent_browser_check', 'agent_browser_uncheck', 'agent_browser_select', 'agent_browser_scroll', 'agent_browser_wait_ms', 'agent_browser_wait_for_selector', 'agent_browser_wait_for_text', 'agent_browser_wait_for_load', 'agent_browser_screenshot', 'agent_browser_get_text', 'agent_browser_get_url', 'agent_browser_get_title', 'agent_browser_eval', 'agent_browser_close', 'agent_browser_back', 'agent_browser_forward', 'agent_browser_reload', 'agent_browser_tab_new', 'agent_browser_tab_list', 'agent_browser_tab_switch', 'agent_browser_tab_close']
+[2026-12-10 12:36:36] ======================================================================
+[2026-12-10 12:36:36] NEW RUN
+[2026-12-10 12:36:36] USER TASK: open https://github.com/vercel-labs/agent-browser AND TELL ME WHAT IS THE USE OF THIS 
+[2026-12-10 12:36:36] Loaded 33 tools: ['agent_browser_tools_profiles', 'agent_browser_open', 'agent_browser_flow_list', 'agent_browser_flow_run', 'agent_browser_flow_steps', 'agent_browser_flow_save', 'agent_browser_read', 'agent_browser_snapshot', 'agent_browser_click', 'agent_browser_fill', 'agent_browser_type', 'agent_browser_press', 'agent_browser_check', 'agent_browser_uncheck', 'agent_browser_select', 'agent_browser_scroll', 'agent_browser_wait_ms', 'agent_browser_wait_for_selector', 'agent_browser_wait_for_text', 'agent_browser_wait_for_load', 'agent_browser_screenshot', 'agent_browser_get_text', 'agent_browser_get_url', 'agent_browser_get_title', 'agent_browser_eval', 'agent_browser_close', 'agent_browser_back', 'agent_browser_forward', 'agent_browser_reload', 'agent_browser_tab_new', 'agent_browser_tab_list', 'agent_browser_tab_switch', 'agent_browser_tab_close']
+[2026-12-10 12:36:36] --- Turn 1 ---
+[2026-12-10 12:36:39] TOOL CALL: agent_browser_open
+[2026-12-10 12:36:39]   INPUT: {"url": "https://github.com/vercel-labs/agent-browser", "session": "github-vercel-agent-browser"}
+[2026-12-10 12:36:47]   OUTPUT: GitHub - vercel-labs/agent-browser: Browser automation CLI for AI agents · GitHub
+[2026-12-10 12:36:47] --- Turn 2 ---
+[2026-12-10 12:36:48] TOOL CALL: agent_browser_read
+[2026-12-10 12:36:48]   INPUT: {"session": "github-vercel-agent-browser", "url": "https://github.com/vercel-labs/agent-browser"}
+[2026-12-10 12:36:51]   OUTPUT: Skip to content
+
+## Navigation Menu
+
+Sign in
+
+-
+
+Products
+
+-
+
+Platform
+
+- GitHubRepository hosting, code review, and collaboration
+
+- CopilotAI coding agent for tasks, projects, and automated work
+
+-
+
+Build & Ship
+
+- ActionsCI/CD and automation
+
+- Code QualityQuality analysis, fixes, and enforcement
+
+- CodespacesCloud development environments
+
+-
+
+Secure
+
+- Code SecurityVulnerability detection and remediation
+
+- Secret ProtectionSecret scanning and leak prevention
+
+All Features
+
+-
+
+Developers
+
+-
+
+Learn
+
+- Documentation
+
+- Training
+
+- Certifications
+
+-
+
+Build
+
+- Build with Copilot
+
+- Customize Copilot
+
+- Integrations
+
+-
+
+Explore
+
+- Trending repos
+
+- GitHub Sponsors
+
+- Developer articles
+
+-
+
+Changelog
+
+- ChangelogYour source for the latest features, improvements, and fixes across GitHub products, all in one place.
+
+-
+
+Businesses
+
+-
+
+By Stage
+
+- Enterprises
+
+- Small and medium teams
+
+- Startups
+
+- Nonprofits
+
+-
+
+By Industry
+
+- Healthcare
+
+- Financial services
+
+- Manufacturing
+
+- Government
+
+- See all industries
+
+-
+
+Evaluate GitHub
+
+- Why GitHub
+
+- Customer Stories
+
+- Business insights
+
+- Trust Center
+
+-
+
+Add-ons
+
+- GitHub Advanced SecurityEnterprise-grade code security
+
+- Copilot for businessEnterprise-grade AI features
+
+- Premium SupportEnterprise-grade 24/7 support
+
+-
+
+Resources
+
+-
+
+Learn & Connect
+
+- Documentation
+
+- Resource center
+
+- Blog
+
+- Events & webinars
+
+- Community Forum
+
+- Customer Stories
+
+- Integrations
+
+-
+
+Support
+
+- Customer support
+
+- Training
+
+- GitHub Status
+
+-
+
+Company
+
+- About
+
+- Partners
+
+- Changelog
+
+-
+
+GitHub Universe
+
+- GitHub UniverseThe event for developers, by developers — talks, workshops, and what’s next for GitHub.
+
+- Pricing
+
+Search/
+
+Sign in
+
+Sign up
+
+Appearance settings
+
+You signed in with another tab or window. Reload to refresh your session.
+You signed out in another tab or window. Reload to refresh your session.
+You switched accounts on another tab or window. Reload to refresh your session.
+
+Dismiss alert
+
+{{ message }}
+
+- vercel-labs
+
+- agent-browser
+
+## Repository navigation
+
+-
+
+- Code
+
+- Issues91 (91)
+
+- Pull requests350 (350)
+
+- Discussions
+
+- Actions
+
+- Projects
+
+- Security and quality
+
+- Insights
+
+More items
+
+agent-browser
+
+Public
+
+- NotificationsYou must be signed in to change notification settings
+
+- Fork3.9k (3.9k)
+
+- Star56k (56k)You must be signed in to star a repository
+
+## About
+
+Browser automation CLI for AI agents
+
+agent-browser.dev
+
+### Resources
+
+Readme
+
+Apache-2.0 license
+
+Activity
+
+Custom properties
+
+### Stars
+
+56.0k stars
+
+### Watchers
+
+110 watching
+
+### Forks
+
+3.9k forks
+
+Report repository
+
+main
+
+BranchesTags
+
+Go to file
+
+Code
+
+Open more actions menu
+
+## Latest commit
+
+## History
+
+972 Commits
+
+972 Commits
+
+## Folders and files
+
+NameName
+
+Last commit message
+
+Last commit date
+
+.agents/skills/technical-writer
+
+.agents/skills/technical-writer
+
+.claude-plugin
+
+.claude-plugin
+
+.github
+
+.github
+
+.husky
+
+.husky
+
+benchmarks
+
+benchmarks
+
+bin
+
+bin
+
+cli
+
+cli
+
+docker
+
+docker
+
+docs
+
+docs
+
+evals
+
+evals
+
+examples
+
+examples
+
+packages
+
+packages
+
+patches
+
+patches
+
+scripts
+
+scripts
+
+skill-data
+
+skill-data
+
+skills/agent-browser
+
+skills/agent-browser
+
+test
+
+test
+
+.claude
+
+.claude
+
+.gitattributes
+
+.gitattributes
+
+.gitignore
+
+.gitignore
+
+.node-version
+
+.node-version
+
+.prettierrc
+
+.prettierrc
+
+AGENTS.md
+
+AGENTS.md
+
+CHANGELOG.md
+
+CHANGELOG.md
+
+LICENSE
+
+LICENSE
+
+README.md
+
+README.md
+
+agent-browser.schema.json
+
+agent-browser.schema.json
+
+package.json
+
+package.json
+
+pnpm-lock.yaml
+
+pnpm-lock.yaml
+
+pnpm-workspace.yaml
+
+pnpm-workspace.yaml
+
+View all files
+
+## Repository files navigation
+
+-
+
+- README
+
+- Apache-2.0 license
+
+More items
+
+# agent-browser
+
+Browser automation for AI agents: open pages, read them as an accessibility tree, and act on elements from the shell.
+
+agent-browser is a native Rust CLI that gives an AI agent a browser it can drive one command at a time. snapshot returns the page as compact text with a ref such as @e1 for each element. The agent acts on a ref, reads the page again to check the result, and repeats. The browser stays open between commands, so each step is one short shell call.
+
+## Install
+
+```
+npm install -g agent-browser
+agent-browser install           # download Chrome for Testing (first time only)
+```
+
+- Homebrew: brew install agent-browser, then agent-browser install.
+
+- Linux: agent-browser install --with-deps also installs the browser's system libraries.
+
+- No install: npx agent-browser open example.com.
+
+Project installs, building from source, upgrade, and doctor are covered in Installation.
+
+## Quick start
+
+```
+agent-browser open example.com
+agent-browser snapshot -i       # interactive elements, each with a ref
+agent-browser click @e1         # act on a ref from that snapshot
+agent-browser get url           # check the result
+agent-browser close
+```
+
+The snapshot for example.com:
+
+```
+- link "Learn more" [ref=e1]
+
+```
+
+- Refs describe the page at the time of the snapshot. After navigation or a DOM change, take a new snapshot before using refs again.
+
+- CSS selectors, text, XPath, and semantic locators also work, for example agent-browser find role button click --name "Submit". See Selectors.
+
+- A click fails, instead of reporting success, when the target is hidden, disabled, outside the viewport, or covered by another element such as a consent banner. Dismiss the covering element, take a new snapshot, and retry.
+
+The full walkthrough is in the quick start.
+
+## How it works
+
+The CLI sends each command to a background daemon that starts on the first command and controls the browser over the Chrome DevTools Protocol. Each --session gets its own daemon and browser. By default, the daemon closes a headless browser and exits after one hour without commands, saving state first when session persistence is configured.
+
+Chrome for Testing is the default browser. You can also attach to a running Chrome with --cdp or --auto-connect (CDP mode), select the Lightpanda or Obscura engine with --engine, drive Mobile Safari in the iOS Simulator, or use a cloud browser provider such as Browserbase, Browserless, Browser Use, Kernel, or AgentCore.
+
+See the Firefox engine guide.
+
+## For AI agents
+
+The CLI ships skills that match its version:

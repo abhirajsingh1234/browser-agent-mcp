@@ -1,0 +1,88 @@
+=======================================================================
+ RUN.txt -- how to run the agent (after SETUP.txt is done once)
+=======================================================================
+
+-----------------------------------------------------------------------
+BASIC USAGE
+-----------------------------------------------------------------------
+1. Open a terminal INSIDE the project folder (the one with agent.py).
+2. Run:
+
+     uv run python agent.py "YOUR TASK IN PLAIN ENGLISH"
+
+   Replace YOUR TASK with whatever you want the browser agent to do.
+   Always put it in quotes.
+
+-----------------------------------------------------------------------
+EXAMPLES
+-----------------------------------------------------------------------
+  uv run python agent.py "open example.com and tell me the page title"
+
+  uv run python agent.py "go to https://github.com/vercel-labs/agent-browser and tell me what the use of this is"
+
+  uv run python agent.py "search for the weather in Tokyo and tell me the forecast"
+
+-----------------------------------------------------------------------
+WHAT YOU'LL SEE WHILE IT RUNS
+-----------------------------------------------------------------------
+  Loaded 33 tools from agent-browser MCP server.
+
+  [tool call] agent_browser_open({'url': '...'})
+  [tool result] <short preview of what came back>
+  [tool call] agent_browser_read({'url': '...'})
+  [tool result] <short preview of what came back>
+  [nemotron] <the model's final written answer>
+
+  --- done --- (full log written to .../logs/log.txt)
+
+This is normal. The model is deciding which browser action to take next,
+one step at a time, until it has enough information to answer you.
+
+-----------------------------------------------------------------------
+WHERE TO SEE THE FULL DETAIL (NOT TRUNCATED)
+-----------------------------------------------------------------------
+Every run also writes a complete, untruncated record to:
+
+  logs/log.txt   (inside the project folder; created automatically)
+
+It shows, for every run:
+  - the exact task you typed
+  - every tool the model called, and the exact input it passed
+  - the exact (full) output that came back from that tool
+  - the model's final answer
+
+Each run is appended below the previous ones, separated by a line of "=".
+Open logs/log.txt in any text editor any time to review what happened.
+
+-----------------------------------------------------------------------
+CHANGING THE MODEL
+-----------------------------------------------------------------------
+To use a different Nemotron variant, open agent.py in a text editor and
+change this line near the top:
+
+  MODEL = "nvidia/nemotron-3.5-bolt-e4b"
+
+Replace the string with the model id shown on that model's own
+"API Reference" tab at https://build.nvidia.com -- NVIDIA sometimes
+retires old ids, so always copy the id from that page rather than
+reusing an old one (a wrong/old id causes a "410 Gone" error).
+
+-----------------------------------------------------------------------
+TROUBLESHOOTING
+-----------------------------------------------------------------------
+"ERROR: set NVIDIA_API_KEY ..."
+  -> You haven't created/filled in .env yet. See SETUP.txt Step 4.
+
+"openai.APIStatusError: Error code: 410"
+  -> The MODEL id in agent.py is out of date. See "Changing the model"
+     above.
+
+"'command not found' / 'not recognized' " for uv, npm, or agent-browser
+  -> Something from SETUP.txt wasn't installed, or you need to close and
+     reopen your terminal after installing it. Re-check SETUP.txt.
+
+Browser seems stuck / nothing happens for a long time
+  -> The underlying browser session auto-closes after 1 hour of no
+     activity, but a single run shouldn't normally take that long. Try
+     Ctrl+C to stop it and run the command again.
+=======================================================================

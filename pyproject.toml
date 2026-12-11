@@ -1,0 +1,16 @@
+[project]
+name = "agent-browser-mcp-setup"
+version = "0.1.0"
+description = "Agent loop connecting agent-browser's MCP server to NVIDIA-hosted Nemotron"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.0.0",
+    "openai>=1.50.0",
+    "python-dotenv>=1.0.0",
+]
+
+[tool.uv]
+package = false
+# This project is just a standalone script (agent.py), not an importable
+# package, so we tell uv not to try to build/install it as one -- just
+# resolve and install the dependencies above into the venv.

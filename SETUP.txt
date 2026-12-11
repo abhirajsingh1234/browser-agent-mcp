@@ -1,0 +1,104 @@
+=======================================================================
+ SETUP.txt -- one-time setup for agent-browser-mcp-setup
+=======================================================================
+
+This project lets an AI model (NVIDIA Nemotron) control a real web browser
+through agent-browser's MCP server. Follow these steps once. After setup,
+see RUN.txt for how to actually run it.
+
+-----------------------------------------------------------------------
+STEP 0 -- Requirements
+-----------------------------------------------------------------------
+You need these installed on your computer BEFORE starting:
+
+  1. Node.js (for npm)   -> https://nodejs.org   (LTS version is fine)
+  2. Python 3.10 or newer -> https://www.python.org/downloads/
+  3. uv (Python package/env manager) -> see Step 2 below to install it
+
+Check what you already have by opening a terminal and running:
+  node -v
+  npm -v
+  python --version
+
+If any of those give an error ("not recognized" / "command not found"),
+install that piece first.
+
+-----------------------------------------------------------------------
+STEP 1 -- Install agent-browser (the browser automation tool)
+-----------------------------------------------------------------------
+Open a terminal in any folder and run:
+
+  npm install -g agent-browser
+
+Then (as a separate command -- do not chain with &&, see note at bottom):
+
+  agent-browser install
+
+This second command downloads Chrome for Testing the first time. It can
+take a minute or two.
+
+-----------------------------------------------------------------------
+STEP 2 -- Install uv (manages the Python environment for this project)
+-----------------------------------------------------------------------
+If you don't already have uv, install it:
+
+  Windows (PowerShell):
+    powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+
+  macOS / Linux:
+    curl -LsSf https://astral.sh/uv/install.sh | sh
+
+Close and reopen your terminal afterward so the `uv` command is recognized.
+Check it worked:
+
+  uv --version
+
+-----------------------------------------------------------------------
+STEP 3 -- Unzip this project and set up its Python environment
+-----------------------------------------------------------------------
+1. Unzip agent-browser-mcp-setup.zip anywhere you like.
+2. Open a terminal INSIDE the unzipped folder (the one containing
+   agent.py, pyproject.toml, uv.lock, etc.)
+3. Run:
+
+     uv sync
+
+   This creates a ".venv" folder and installs exactly the Python packages
+   this project needs (openai, mcp, python-dotenv), at the exact versions
+   listed in uv.lock. You do not need to activate the environment manually
+   -- "uv run" (used in RUN.txt) handles that for you.
+
+-----------------------------------------------------------------------
+STEP 4 -- Get an NVIDIA API key and add it to the project
+-----------------------------------------------------------------------
+1. Go to https://build.nvidia.com and sign up / log in (free).
+2. Find the Nemotron model you want to use (e.g. search "nemotron") and
+   generate an API key from its page (button usually says "Get API Key").
+   Your key will look like: nvapi-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+3. Back in the project folder, make a copy of the example env file:
+
+     Windows (PowerShell):   cp .env.example .env
+     macOS / Linux:           cp .env.example .env
+
+4. Open the new ".env" file in any text editor and replace the placeholder
+   with your real key:
+
+     NVIDIA_API_KEY=nvapi-your-real-key-here
+
+5. Save and close the file. Never share this file or commit it to git --
+   it's your private key.
+
+-----------------------------------------------------------------------
+SETUP COMPLETE
+-----------------------------------------------------------------------
+You're ready. Open RUN.txt for how to actually run the agent.
+
+-----------------------------------------------------------------------
+NOTE for Windows PowerShell users
+-----------------------------------------------------------------------
+Older Windows PowerShell (the default "powershell.exe") does not support
+"&&" to chain two commands on one line the way Mac/Linux terminals do.
+Run commands one at a time on separate lines, as shown above, or use ";"
+instead of "&&" if you want one line (note: ";" always runs the next
+command even if the first one failed, unlike "&&").
+=======================================================================
